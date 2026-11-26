@@ -4,7 +4,7 @@
 
 ### Computer Engineer | Software Test Engineer | QA Engineer
 
-Software Test Engineer with **5+ years of experience** in end-to-end quality assurance across telecommunications, insurance, healthcare, and AI-powered low-code platforms.
+Software Test Engineer with **5+ years of experience** in end-to-end quality assurance across telecommunications, insurance, healthcare, and software platforms.
 
 With a background in React Native development, I combine technical problem-solving with a quality-focused mindset. My interests include **test automation, API quality engineering, and AI-assisted software testing**.
 
@@ -36,7 +36,8 @@ With a background in React Native development, I combine technical problem-solvi
 - Postman, Swagger/OpenAPI, REST API, JMeter
 
 **Programming & Automation**
-- Python, React Native, Appium
+- Python, Pytest, HTTPX, Playwright, React Native
+- Appium (currently learning)
 
 **Databases**
 - SQL, Microsoft SQL Server (MSSQL), PostgreSQL
@@ -45,7 +46,7 @@ With a background in React Native development, I combine technical problem-solvi
 - Git, GitHub Actions, Jenkins, Docker
 
 **AI-assisted Testing**
-- Claude, Ollama
+- Claude Code, Codex, Ollama
 
 ---
 
@@ -99,6 +100,14 @@ Built a Python automation that retrieves defect and test execution metrics from 
 - Tracks open and resolved defects, priorities, and resolution times
 - Automates recurring QA reporting
 - Reduced weekly reporting time from **15–20 minutes to under 1 minute**
+
+---
+
+## 🎮 Game Development
+
+### Independent Game Development
+
+Developing original game projects with React Native, Unity, and Blender. Work includes mobile development, game engine workflows, and 3D asset creation, with Claude Code and Codex supporting ideation, coding, debugging, and iteration.
 
 ---
 
